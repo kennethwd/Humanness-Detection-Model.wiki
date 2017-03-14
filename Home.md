@@ -1,0 +1,5 @@
+Welcome to the Humanness-Detection-Model wiki!
+
+
+Abstract 
+This project addresses the growing demand for an effective humanness detection solution in digital marketing. The project uses the KDD (Knowledge Discovery in Databases) process on temporal data collected from Amobee, a cross channel and cross device digital marketing company. The ability to accurately predict and separate valid online traffic from fraudulent traffic using ad serving log files, will reduce the misallocation of spends and increase the level of trust in advertising traffic quality. Amobee’s big data and ad serving platforms has a highly diverse audience composition plus a high level of sales conversions; and are uniquely positioned to succeed in this field of cyber security. The project demonstrates an effective fraud detection framework using fraud analytics methods on data stored in a Hadoop infrastructure. The project explores the link between an effective predictive model, the benefit of good feature engineering and how to handle high dimensionality when dealing with a supervised learning algorithm.
