@@ -1,4 +1,4 @@
-Welcome to the Humanness-Detection-Model wiki!
+Welcome to the Humanness-Detection-Model (Sample of Thesis) wiki!
 
 
 Abstract 
